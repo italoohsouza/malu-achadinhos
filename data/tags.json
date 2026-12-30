@@ -1,28 +1,16 @@
 {
-  "version": "20261230031347-c7a2dfee",
-  "updated_at": "2026-12-30T03:13:47.864Z",
+  "version": "20261230031404-b2d0efb5",
+  "updated_at": "2026-12-30T03:14:04.452Z",
   "items": [
     {
       "slug": "achadinho",
       "label": "#achadinho",
       "is_popular": true,
-      "count": 3
+      "count": 2
     },
     {
       "slug": "promocao",
       "label": "#promocao",
-      "is_popular": true,
-      "count": 3
-    },
-    {
-      "slug": "baratinho",
-      "label": "#baratinho",
-      "is_popular": true,
-      "count": 2
-    },
-    {
-      "slug": "tecnologia",
-      "label": "#tecnologia",
       "is_popular": true,
       "count": 2
     },
@@ -39,6 +27,12 @@
       "count": 1
     },
     {
+      "slug": "baratinho",
+      "label": "#baratinho",
+      "is_popular": true,
+      "count": 1
+    },
+    {
       "slug": "casinha",
       "label": "#casinha",
       "is_popular": true,
@@ -47,6 +41,12 @@
     {
       "slug": "organizacao",
       "label": "#organizacao",
+      "is_popular": true,
+      "count": 1
+    },
+    {
+      "slug": "tecnologia",
+      "label": "#tecnologia",
       "is_popular": true,
       "count": 1
     },

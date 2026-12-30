@@ -1,6 +1,6 @@
 {
-  "version": "20261230031347-c7a2dfee",
-  "updated_at": "2026-12-30T03:13:47.864Z",
+  "version": "20261230031404-b2d0efb5",
+  "updated_at": "2026-12-30T03:14:04.452Z",
   "items": [
     {
       "slug": "beleza",
@@ -40,7 +40,7 @@
       "icon": "cpu",
       "sort_order": 5,
       "is_featured": true,
-      "count": 1
+      "count": 0
     },
     {
       "slug": "acessorios",

@@ -1,6 +1,6 @@
 {
-  "version": "20261230031347-c7a2dfee",
-  "updated_at": "2026-12-30T03:13:47.864Z",
+  "version": "20261230031404-b2d0efb5",
+  "updated_at": "2026-12-30T03:14:04.452Z",
   "items": [
     {
       "id": 8,
@@ -67,41 +67,6 @@
       "featured_order": 999,
       "published_at": "2026-12-30T02:12:44.603Z",
       "popularity_score": 11400
-    },
-    {
-      "id": 4,
-      "code": "#004",
-      "name": "Fone de Ouvido Sem Fio TWS Compacto com Estojo Recarregável",
-      "slug": "fone-de-ouvido-sem-fio-tws-compacto-com-estojo-recarregavel-004",
-      "description": "Conexão sem fio rápida, encaixe confortável para treino ou trabalho e estojo compacto que cabe no bolso.",
-      "keywords": "fone bluetooth sem fio ouvido tws headset musica academia celular cancelamento ruido",
-      "image": "./assets/products/fone-de-ouvido-sem-fio-tws-compacto-com-estojo-recarregavel-004.png",
-      "price_cents": 5990,
-      "price_formatted": "R$ 59,90",
-      "original_price_cents": 12990,
-      "original_price_formatted": "R$ 129,90",
-      "discount_pct": 54,
-      "buy_url": "https://shopee.com.br/product/1044510/2298451004",
-      "marketplace": "shopee",
-      "marketplace_label": "Shopee",
-      "category": "tecnologia",
-      "category_name": "Tecnologia",
-      "tags": [
-        "tecnologia",
-        "achadinho",
-        "promocao",
-        "baratinho"
-      ],
-      "hashtags": [
-        "#tecnologia",
-        "#achadinho",
-        "#promocao",
-        "#baratinho"
-      ],
-      "is_featured": false,
-      "featured_order": 999,
-      "published_at": "2026-12-30T02:12:44.583Z",
-      "popularity_score": 31200
     },
     {
       "id": 3,
