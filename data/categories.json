@@ -1,6 +1,6 @@
 {
-  "version": "20261230015220-8f8cb4d4",
-  "updated_at": "2026-12-30T01:52:20.941Z",
+  "version": "20261230031217-c7a2dfee",
+  "updated_at": "2026-12-30T03:12:17.899Z",
   "items": [
     {
       "slug": "beleza",
@@ -24,7 +24,7 @@
       "icon": "home",
       "sort_order": 3,
       "is_featured": true,
-      "count": 1
+      "count": 0
     },
     {
       "slug": "cozinha",
@@ -32,7 +32,7 @@
       "icon": "utensils",
       "sort_order": 4,
       "is_featured": true,
-      "count": 2
+      "count": 1
     },
     {
       "slug": "tecnologia",

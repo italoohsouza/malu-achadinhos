@@ -1,40 +1,22 @@
 {
-  "version": "20261230015220-8f8cb4d4",
-  "updated_at": "2026-12-30T01:52:20.941Z",
+  "version": "20261230031217-c7a2dfee",
+  "updated_at": "2026-12-30T03:12:17.899Z",
   "items": [
     {
       "slug": "achadinho",
       "label": "#achadinho",
       "is_popular": true,
-      "count": 5
-    },
-    {
-      "slug": "baratinho",
-      "label": "#baratinho",
-      "is_popular": true,
-      "count": 4
+      "count": 3
     },
     {
       "slug": "promocao",
       "label": "#promocao",
       "is_popular": true,
-      "count": 4
-    },
-    {
-      "slug": "utilidades",
-      "label": "#utilidades",
-      "is_popular": true,
-      "count": 4
-    },
-    {
-      "slug": "ate50reais",
-      "label": "#ate50reais",
-      "is_popular": true,
       "count": 3
     },
     {
-      "slug": "casinha",
-      "label": "#casinha",
+      "slug": "baratinho",
+      "label": "#baratinho",
       "is_popular": true,
       "count": 2
     },
@@ -43,6 +25,24 @@
       "label": "#tecnologia",
       "is_popular": true,
       "count": 2
+    },
+    {
+      "slug": "utilidades",
+      "label": "#utilidades",
+      "is_popular": true,
+      "count": 2
+    },
+    {
+      "slug": "ate50reais",
+      "label": "#ate50reais",
+      "is_popular": true,
+      "count": 1
+    },
+    {
+      "slug": "casinha",
+      "label": "#casinha",
+      "is_popular": true,
+      "count": 1
     },
     {
       "slug": "organizacao",
