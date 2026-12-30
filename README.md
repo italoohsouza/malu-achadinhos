@@ -4,7 +4,8 @@ Página pública estática e mobile-first do catálogo **Achadinhos da Malu**. F
 
 ## Funcionalidades
 
-- **Identidade visual própria da Malu**: amarelo, laranja, azul-petróleo e creme quente, tipografia amigável e ilustrações 3D da personagem.
+- **Identidade visual da Malu**: amarelo para marca e destaque, laranja para ação (botões de compra), azul-petróleo para texto e estrutura. Títulos em Bricolage Grotesque, textos em Plus Jakarta Sans.
+- **Detalhes do produto**: tocar no card abre foto maior, descrição, hashtags e o link direto daquele achadinho.
 - **Pesquisa inteligente em tempo real**: ignora acentos e maiúsculas/minúsculas, aceita múltiplas palavras, busca por nome, descrição, categoria, palavras-chave e `#hashtags`, com sugestões instantâneas.
 - **Filtros combináveis & URLs compartilháveis**:
   - `?categoria=beleza`
@@ -21,7 +22,8 @@ Página pública estática e mobile-first do catálogo **Achadinhos da Malu**. F
 ```text
 malu-achadinhos/
 ├── index.html
-├── styles.css
+├── malu-ui.css        # Base visual compartilhada com o malu-admin (cópia idêntica)
+├── styles.css         # Layout e componentes só da vitrine
 ├── js/
 │   ├── app.js
 │   ├── search.js
@@ -42,6 +44,8 @@ malu-achadinhos/
 │   └── vitrine.test.js
 └── .github/workflows/deploy-pages.yml
 ```
+
+> `malu-ui.css` guarda os tokens (cores, tipografia, espaços, raios) e os componentes comuns. Ao mudar, copie o arquivo para `malu-admin/public/malu-ui.css`: o `npm test` do painel acusa se os dois ficarem diferentes.
 
 > Todos os caminhos são relativos (`./`) para compatibilidade nativa com subcaminhos do GitHub Pages (ex.: `https://usuario.github.io/malu-achadinhos/`).
 

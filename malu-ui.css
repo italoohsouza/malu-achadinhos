@@ -1,0 +1,426 @@
+/* ==========================================================================
+   Malu UI — base visual compartilhada
+   Arquivo ESPELHADO: malu-achadinhos/malu-ui.css e malu-admin/public/malu-ui.css
+   devem ser idênticos. Mudou aqui, copie para o outro projeto
+   (o teste test/design-system.test.js do malu-admin acusa diferença).
+
+   Papéis das cores
+   - Amarelo  (primary)   marca e destaque. Texto sobre ele é sempre petróleo.
+   - Laranja  (secondary) ação e conversão. Um botão laranja por contexto.
+   - Petróleo (accent)    texto, navegação e estrutura.
+   ========================================================================== */
+
+:root {
+  /* Marca */
+  --color-primary: #FFC72C;
+  --color-primary-strong: #F5B800;
+  --color-primary-soft: #FFF1C7;
+  --color-on-primary: #0F3440;
+
+  --color-secondary: #CC4A0E;
+  --color-secondary-hover: #AF3D09;
+  --color-secondary-soft: #FFEEE4;
+  --color-secondary-text: #B5400A;
+  --color-on-secondary: #FFFFFF;
+
+  --color-accent: #0F3440;
+  --color-accent-hover: #1A4958;
+  --color-accent-soft: #E3EDF0;
+  --color-on-accent: #FFFFFF;
+  --color-on-accent-muted: #B4C8CF;
+
+  /* Superfícies e texto */
+  --color-bg: #F3F6F6;
+  --color-surface: #FFFFFF;
+  --color-surface-sunken: #E6EDEF;
+  --color-border: #DCE4E6;
+  --color-border-strong: #84979F;
+  --color-text: #0F3440;
+  --color-text-secondary: #4C616A;
+
+  /* Estados */
+  --color-success: #0B7248;
+  --color-success-soft: #E4F4EC;
+  --color-warning: #8A5300;
+  --color-warning-soft: #FFF3D1;
+  --color-error: #BC2B2B;
+  --color-error-soft: #FDECEC;
+  --color-info: #1F5FA8;
+  --color-info-soft: #E8F1FB;
+
+  /* Lojas parceiras (só no marcador da loja) */
+  --store-shopee: #EE4D2D;
+  --store-ml: #FFE600;
+
+  /* Tipografia */
+  --font-display: 'Bricolage Grotesque', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+
+  --text-display: clamp(1.625rem, 1.05rem + 2.4vw, 2.75rem);
+  --text-h1: clamp(1.5rem, 1.3rem + 0.7vw, 1.875rem);
+  --text-h2: clamp(1.1875rem, 1.1rem + 0.35vw, 1.375rem);
+  --text-h3: 1rem;
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+  --text-caption: 0.8125rem;
+  --text-label: 0.8125rem;
+
+  /* Espaço (base 4) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Forma */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+  --border-width: 1px;
+
+  --control-sm: 34px;
+  --control-md: 42px;
+  --control-lg: 50px;
+
+  /* Sombra só para o que flutua */
+  --shadow-raised: 0 6px 18px rgb(15 52 64 / 0.10);
+  --shadow-overlay: 0 20px 56px rgb(15 52 64 / 0.24);
+
+  /* Movimento */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --speed-fast: 140ms;
+  --speed: 220ms;
+
+  --focus-color: #0F3440;
+  --container: 1240px;
+}
+
+/* --- Base ---------------------------------------------------------------- */
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, p, ul, ol, figure, fieldset { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+fieldset { border: 0; min-width: 0; }
+img, svg, video { display: block; max-width: 100%; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: inherit; }
+
+h1, h2, .display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+.display { font-size: var(--text-display); font-weight: 800; line-height: 1.06; letter-spacing: -0.025em; }
+h1 { font-size: var(--text-h1); }
+h2 { font-size: var(--text-h2); }
+h3 { font-size: var(--text-h3); font-weight: 700; line-height: 1.35; }
+
+:focus-visible {
+  outline: 3px solid var(--focus-color);
+  outline-offset: 2px;
+}
+
+::selection { background: var(--color-primary); color: var(--color-on-primary); }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 100;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font-weight: 700;
+  transform: translateY(-200%);
+}
+.skip-link:focus { transform: none; }
+
+/* --- Botões --------------------------------------------------------------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: var(--control-md);
+  padding: 8px 18px;
+  border: var(--border-width) solid transparent;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--color-text);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color var(--speed-fast) var(--ease), border-color var(--speed-fast) var(--ease), transform var(--speed-fast) var(--ease);
+}
+.btn:active:not(:disabled) { transform: scale(0.98); }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; }
+.btn svg { flex: none; }
+
+.btn-primary { background: var(--color-secondary); color: var(--color-on-secondary); }
+.btn-primary:hover:not(:disabled) { background: var(--color-secondary-hover); }
+
+.btn-secondary { background: var(--color-surface); border-color: var(--color-border-strong); }
+.btn-secondary:hover:not(:disabled) { background: var(--color-accent-soft); border-color: var(--color-accent); }
+
+.btn-ghost:hover:not(:disabled) { background: var(--color-accent-soft); }
+
+.btn-danger { color: var(--color-error); }
+.btn-danger:hover:not(:disabled) { background: var(--color-error-soft); }
+.btn-danger-solid { background: var(--color-error); color: #fff; }
+.btn-danger-solid:hover:not(:disabled) { background: #9C2020; }
+
+.btn-sm { min-height: var(--control-sm); padding: 5px 13px; font-size: var(--text-small); }
+.btn-lg { min-height: var(--control-lg); padding: 12px 26px; font-size: 1rem; }
+.btn-block { width: 100%; }
+.btn-icon { width: var(--control-md); padding: 0; }
+.btn-icon.btn-sm { width: var(--control-sm); }
+
+/* --- Campos --------------------------------------------------------------- */
+.input,
+.select {
+  width: 100%;
+  min-height: var(--control-md);
+  padding: 8px 14px;
+  border: var(--border-width) solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  transition: border-color var(--speed-fast) var(--ease), box-shadow var(--speed-fast) var(--ease);
+}
+.input::placeholder { color: #61757D; opacity: 1; }
+.input:hover, .select:hover { border-color: var(--color-accent); }
+.input:focus, .select:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgb(255 199 44 / 0.6);
+}
+.select {
+  appearance: none;
+  padding-right: 38px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%230F3440' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 13px center;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+input[type="checkbox"], input[type="radio"] { width: 18px; height: 18px; margin: 0; flex: none; accent-color: var(--color-accent); }
+
+/* --- Controle segmentado -------------------------------------------------- */
+.segmented {
+  display: inline-flex;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+  gap: 2px;
+  padding: 3px;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-sunken);
+}
+.segmented button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 36px;
+  padding: 6px 14px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--color-text-secondary);
+  font-size: var(--text-small);
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color var(--speed-fast) var(--ease), color var(--speed-fast) var(--ease);
+}
+.segmented button:hover { color: var(--color-text); }
+.segmented button.active { background: var(--color-accent); color: var(--color-on-accent); }
+
+/* --- Chips, badges e marcadores ------------------------------------------- */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 5px 13px;
+  border: var(--border-width) solid var(--color-border-strong);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: var(--text-small);
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition: background-color var(--speed-fast) var(--ease), border-color var(--speed-fast) var(--ease);
+}
+button.chip:hover { border-color: var(--color-accent); background: var(--color-accent-soft); }
+.chip.active, button.chip.active:hover { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-on-accent); }
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-sunken);
+  color: var(--color-text-secondary);
+  font-size: var(--text-caption);
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.badge.is-success { background: var(--color-success-soft); color: var(--color-success); }
+.badge.is-warning { background: var(--color-warning-soft); color: var(--color-warning); }
+.badge.is-error { background: var(--color-error-soft); color: var(--color-error); }
+.badge.is-info { background: var(--color-info-soft); color: var(--color-info); }
+.badge.is-brand { background: var(--color-primary-soft); color: var(--color-on-primary); }
+
+.discount-badge {
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font-size: var(--text-caption);
+  font-weight: 800;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.store-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-text-secondary);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.store-tag::before, .store-dot {
+  content: '';
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: var(--color-border-strong);
+}
+.store-tag.shopee::before, .store-dot.shopee { background: var(--store-shopee); }
+.store-tag.mercadolivre::before, .store-dot.mercadolivre { background: var(--store-ml); box-shadow: inset 0 0 0 1px rgb(15 52 64 / 0.45); }
+
+/* --- Estado vazio --------------------------------------------------------- */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-8) var(--space-5) var(--space-10);
+  text-align: center;
+}
+/* Malu da cintura para cima, em medalhão amarelo */
+.empty-state img {
+  width: 168px;
+  height: 168px;
+  margin-bottom: var(--space-2);
+  padding-top: 12px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  object-fit: cover;
+  object-position: top;
+}
+.empty-state h2, .empty-state h3 { font-family: var(--font-display); font-size: var(--text-h2); line-height: 1.2; text-wrap: balance; }
+.empty-state p { max-width: 46ch; color: var(--color-text-secondary); text-wrap: pretty; }
+.empty-state .btn { margin-top: var(--space-3); }
+
+/* --- Carregamento --------------------------------------------------------- */
+.skeleton {
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-sunken);
+  animation: malu-pulse 1.3s ease-in-out infinite alternate;
+}
+@keyframes malu-pulse { to { background: #D8E2E5; } }
+
+/* --- Avisos --------------------------------------------------------------- */
+.toast {
+  padding: 13px 18px;
+  border-radius: var(--radius-md);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  box-shadow: var(--shadow-overlay);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.4;
+  animation: malu-rise var(--speed) var(--ease);
+}
+@keyframes malu-rise { from { opacity: 0; transform: translateY(10px); } }
+
+/* --- Diálogo --------------------------------------------------------------- */
+dialog.dialog {
+  width: min(100% - 32px, var(--dialog-width, 460px));
+  max-height: min(100dvh - 32px, 860px);
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: var(--shadow-overlay);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+dialog.dialog[open] { animation: malu-rise var(--speed) var(--ease); }
+dialog.dialog::backdrop { background: rgb(9 33 41 / 0.6); }
+
+@media (pointer: coarse) {
+  .btn { min-height: 44px; }
+  .btn-sm { min-height: 40px; }
+  .btn-icon.btn-sm { width: 40px; }
+  .chip { min-height: 40px; }
+  .segmented button { min-height: 40px; }
+  /* 16px evita o zoom automático do iOS ao focar */
+  .input, .select { min-height: 46px; font-size: 1rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
