@@ -1,24 +1,12 @@
 {
-  "version": "20261230031437-55ece91a",
-  "updated_at": "2026-12-30T03:14:37.113Z",
+  "version": "20261230031445-67928e2f",
+  "updated_at": "2026-12-30T03:14:45.427Z",
   "items": [
     {
       "slug": "achadinho",
       "label": "#achadinho",
       "is_popular": true,
-      "count": 1
-    },
-    {
-      "slug": "promocao",
-      "label": "#promocao",
-      "is_popular": true,
-      "count": 1
-    },
-    {
-      "slug": "tecnologia",
-      "label": "#tecnologia",
-      "is_popular": true,
-      "count": 1
+      "count": 0
     },
     {
       "slug": "ate50reais",
@@ -53,6 +41,18 @@
     {
       "slug": "organizacao",
       "label": "#organizacao",
+      "is_popular": true,
+      "count": 0
+    },
+    {
+      "slug": "promocao",
+      "label": "#promocao",
+      "is_popular": true,
+      "count": 0
+    },
+    {
+      "slug": "tecnologia",
+      "label": "#tecnologia",
       "is_popular": true,
       "count": 0
     },

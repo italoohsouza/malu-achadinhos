@@ -1,39 +1,5 @@
 {
-  "version": "20261230031437-55ece91a",
-  "updated_at": "2026-12-30T03:14:37.113Z",
-  "items": [
-    {
-      "id": 8,
-      "code": "#008",
-      "name": "Mini Projetor Smart Portátil Full HD Wi-Fi Bluetooth Compacto",
-      "slug": "mini-projetor-smart-portatil-full-hd-wi-fi-bluetooth-compacto-00",
-      "description": "Transforme qualquer parede em tela de cinema em casa. Leve, fácil de conectar ao celular e ótimo para noites de filme.",
-      "keywords": "projetor cinema casa smart wifi bluetooth portatil filme quarto tv tela grande",
-      "image": "./assets/products/mini-projetor-smart-portatil-full-hd-wi-fi-bluetooth-compacto-00.png",
-      "price_cents": 29990,
-      "price_formatted": "R$ 299,90",
-      "original_price_cents": 47990,
-      "original_price_formatted": "R$ 479,90",
-      "discount_pct": 38,
-      "buy_url": "https://mercadolivre.com/sec/mockProjetorHD",
-      "marketplace": "mercadolivre",
-      "marketplace_label": "Mercado Livre",
-      "category": "eletronicos",
-      "category_name": "Eletrônicos",
-      "tags": [
-        "tecnologia",
-        "achadinho",
-        "promocao"
-      ],
-      "hashtags": [
-        "#tecnologia",
-        "#achadinho",
-        "#promocao"
-      ],
-      "is_featured": false,
-      "featured_order": 999,
-      "published_at": "2026-12-30T02:12:44.607Z",
-      "popularity_score": 8920
-    }
-  ]
+  "version": "20261230031445-67928e2f",
+  "updated_at": "2026-12-30T03:14:45.427Z",
+  "items": []
 }
