@@ -1,6 +1,6 @@
 {
-  "version": "20261230202042-0757e55b",
-  "updated_at": "2026-12-30T20:20:42.303Z",
+  "version": "20261230205507-2d7137f0",
+  "updated_at": "2026-12-30T20:55:07.420Z",
   "items": [
     {
       "id": 10,
@@ -37,7 +37,7 @@
       "is_featured": true,
       "featured_order": 999,
       "published_at": "2026-12-30T18:02:43.597Z",
-      "popularity_score": null
+      "popularity_score": 100000
     }
   ]
 }
