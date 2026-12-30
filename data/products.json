@@ -1,6 +1,6 @@
 {
-  "version": "20261230031421-ce131594",
-  "updated_at": "2026-12-30T03:14:21.783Z",
+  "version": "20261230031437-55ece91a",
+  "updated_at": "2026-12-30T03:14:37.113Z",
   "items": [
     {
       "id": 8,
@@ -34,39 +34,6 @@
       "featured_order": 999,
       "published_at": "2026-12-30T02:12:44.607Z",
       "popularity_score": 8920
-    },
-    {
-      "id": 7,
-      "code": "#007",
-      "name": "Garrafa Térmica Inox 1L Parede Dupla Mantém Gelado 24h",
-      "slug": "garrafa-termica-inox-1l-parede-dupla-mantem-gelado-24h-007",
-      "description": "Água gelada o dia inteiro na academia, escritório ou viagem. Tampa com alça prática e acabamento fosco.",
-      "keywords": "garrafa termica inox agua gelada academia treino escritorio viagem 1 litro",
-      "image": "./assets/products/garrafa-termica-inox-1l-parede-dupla-mantem-gelado-24h-007.png",
-      "price_cents": 8990,
-      "price_formatted": "R$ 89,90",
-      "original_price_cents": 14990,
-      "original_price_formatted": "R$ 149,90",
-      "discount_pct": 40,
-      "buy_url": "https://mercadolivre.com/sec/mockGarrafa1L",
-      "marketplace": "mercadolivre",
-      "marketplace_label": "Mercado Livre",
-      "category": "cozinha",
-      "category_name": "Cozinha",
-      "tags": [
-        "achadinho",
-        "utilidades",
-        "promocao"
-      ],
-      "hashtags": [
-        "#achadinho",
-        "#utilidades",
-        "#promocao"
-      ],
-      "is_featured": false,
-      "featured_order": 999,
-      "published_at": "2026-12-30T02:12:44.603Z",
-      "popularity_score": 11400
     }
   ]
 }
