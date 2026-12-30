@@ -1,5 +1,43 @@
 {
-  "version": "20261230165932-67928e2f",
-  "updated_at": "2026-12-30T16:59:32.989Z",
-  "items": []
+  "version": "20261230180245-b449d869",
+  "updated_at": "2026-12-30T18:02:45.773Z",
+  "items": [
+    {
+      "id": 10,
+      "code": "#001",
+      "name": "Conjunto Panelas Antiaderente 10 Peças Teflon Várias Cores",
+      "slug": "conjunto-panelas-antiaderente-10-pecas-teflon-varias-cores-001",
+      "description": "🍳 Deixe sua cozinha mais prática e bonita! O jogo de panelas com 10 peças possui revestimento antiaderente de 5 camadas, garantindo cozimento uniforme, facilidade na limpeza e alimentos que não grudam. Conta com tampas de vidro temperado, cabos antitérmicos e acessórios em nylon. Um conjunto completo para facilitar suas receitas e transformar o dia a dia na cozinha!",
+      "keywords": "Jogo de panelas, kit de panelas, conjunto de panelas, panelas antiaderentes, panelas 10 peças, kit cozinha, utensílios de cozinha, panelas de alumínio, panelas com tampa de vidro, kit panelas completo, panelas que não grudam, frigideiras antiaderentes, caçarolas, fervedor, kit de utensílios, acessórios de cozinha, cozinha prática, jogo de panelas completo, panelas modernas, kit dona de casa.",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_660948-MLB119040662448_112026-F-conjunto-panelas-antiaderente-10-pecas-teflon-varias-cores.webp",
+      "price_cents": 19851,
+      "price_formatted": "R$ 198,51",
+      "original_price_cents": 29900,
+      "original_price_formatted": "R$ 299,00",
+      "discount_pct": 34,
+      "buy_url": "https://meli.la/1vvhodV",
+      "marketplace": "mercadolivre",
+      "marketplace_label": "Mercado Livre",
+      "category": "beleza",
+      "category_name": "Beleza",
+      "tags": [
+        "utilidades",
+        "casinha",
+        "promocao",
+        "achadinho",
+        "baratinho"
+      ],
+      "hashtags": [
+        "#utilidades",
+        "#casinha",
+        "#promocao",
+        "#achadinho",
+        "#baratinho"
+      ],
+      "is_featured": true,
+      "featured_order": 999,
+      "published_at": "2026-12-30T18:02:43.597Z",
+      "popularity_score": null
+    }
+  ]
 }
