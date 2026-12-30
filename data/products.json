@@ -1,6 +1,6 @@
 {
-  "version": "20261230180344-39043806",
-  "updated_at": "2026-12-30T18:03:44.472Z",
+  "version": "20261230202042-0757e55b",
+  "updated_at": "2026-12-30T20:20:42.303Z",
   "items": [
     {
       "id": 10,
@@ -9,7 +9,7 @@
       "slug": "conjunto-panelas-antiaderente-10-pecas-teflon-varias-cores-001",
       "description": "🍳 Deixe sua cozinha mais prática e bonita! O jogo de panelas com 10 peças possui revestimento antiaderente de 5 camadas, garantindo cozimento uniforme, facilidade na limpeza e alimentos que não grudam. Conta com tampas de vidro temperado, cabos antitérmicos e acessórios em nylon. Um conjunto completo para facilitar suas receitas e transformar o dia a dia na cozinha!",
       "keywords": "Jogo de panelas, kit de panelas, conjunto de panelas, panelas antiaderentes, panelas 10 peças, kit cozinha, utensílios de cozinha, panelas de alumínio, panelas com tampa de vidro, kit panelas completo, panelas que não grudam, frigideiras antiaderentes, caçarolas, fervedor, kit de utensílios, acessórios de cozinha, cozinha prática, jogo de panelas completo, panelas modernas, kit dona de casa.",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_660948-MLB119040662448_112026-F-conjunto-panelas-antiaderente-10-pecas-teflon-varias-cores.webp",
+      "image": "./assets/products/conjunto-panelas-antiaderente-10-pecas-teflon-varias-cores-001.webp",
       "price_cents": 19851,
       "price_formatted": "R$ 198,51",
       "original_price_cents": 29900,
