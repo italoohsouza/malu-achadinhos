@@ -1,43 +1,5 @@
 {
-  "version": "20261230153137-d613881d",
-  "updated_at": "2026-12-30T15:31:37.412Z",
-  "items": [
-    {
-      "id": 4,
-      "code": "#001",
-      "name": "Mini Liquidificador Portátil USB Recarregável 380ml 6 Lâminas",
-      "slug": "mini-liquidificador-portatil-usb-recarregavel-380ml-6-laminas-00",
-      "description": "Prepara vitaminas, shakes e sucos em segundos onde você estiver. Carregamento USB prático e copo fácil de lavar.",
-      "keywords": "liquidificador mixer portatil shake suco vitamina academia viagem usb copo",
-      "image": "./assets/products/mini-liquidificador-portatil-usb-recarregavel-380ml-6-laminas-00.png",
-      "price_cents": 4290,
-      "price_formatted": "R$ 42,90",
-      "original_price_cents": 8990,
-      "original_price_formatted": "R$ 89,90",
-      "discount_pct": 52,
-      "buy_url": "https://shopee.com.br/product/1008812/2298451001",
-      "marketplace": "shopee",
-      "marketplace_label": "Shopee",
-      "category": "cozinha",
-      "category_name": "Cozinha",
-      "tags": [
-        "achadinho",
-        "baratinho",
-        "utilidades",
-        "promocao",
-        "ate50reais"
-      ],
-      "hashtags": [
-        "#achadinho",
-        "#baratinho",
-        "#utilidades",
-        "#promocao",
-        "#ate50reais"
-      ],
-      "is_featured": true,
-      "featured_order": 1,
-      "published_at": "2026-12-30T15:31:37.330Z",
-      "popularity_score": 14820
-    }
-  ]
+  "version": "20261230165932-67928e2f",
+  "updated_at": "2026-12-30T16:59:32.989Z",
+  "items": []
 }
