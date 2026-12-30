@@ -1,6 +1,6 @@
 {
-  "version": "20261230031404-b2d0efb5",
-  "updated_at": "2026-12-30T03:14:04.452Z",
+  "version": "20261230031421-ce131594",
+  "updated_at": "2026-12-30T03:14:21.783Z",
   "items": [
     {
       "slug": "beleza",
@@ -64,7 +64,7 @@
       "icon": "layers",
       "sort_order": 8,
       "is_featured": true,
-      "count": 1
+      "count": 0
     },
     {
       "slug": "infantil",

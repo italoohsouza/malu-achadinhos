@@ -1,9 +1,9 @@
 {
-  "version": "20261230031404-b2d0efb5",
-  "sha256": "b2d0efb52a51d39c7f940abb873fdf98ca4fccba6cf0de55e9f00e6c7a02a1bf",
-  "published_at": "2026-12-30T03:14:04.452Z",
+  "version": "20261230031421-ce131594",
+  "sha256": "ce131594cbaa7336017f2a043b17fa67cbe648bd1c228c8d96c5801766426c0a",
+  "published_at": "2026-12-30T03:14:21.783Z",
   "counts": {
-    "products": 3,
+    "products": 2,
     "featured": 0,
     "categories": 10,
     "tags": 10

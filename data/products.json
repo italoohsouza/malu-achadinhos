@@ -1,6 +1,6 @@
 {
-  "version": "20261230031404-b2d0efb5",
-  "updated_at": "2026-12-30T03:14:04.452Z",
+  "version": "20261230031421-ce131594",
+  "updated_at": "2026-12-30T03:14:21.783Z",
   "items": [
     {
       "id": 8,
@@ -67,43 +67,6 @@
       "featured_order": 999,
       "published_at": "2026-12-30T02:12:44.603Z",
       "popularity_score": 11400
-    },
-    {
-      "id": 3,
-      "code": "#003",
-      "name": "Organizador Giratório 360° Acrílico Cristal para Temperos e Bancada",
-      "slug": "organizador-giratorio-360-acrilico-cristal-para-temperos-e-banca",
-      "description": "Gira suave em 360 graus para manter temperos, molhos, cosméticos ou produtos de skincare sempre à mão com visual limpo.",
-      "keywords": "organizador giratorio bandeja acrilico temperos geladeira bancada skincare maquiagem",
-      "image": "./assets/products/organizador-giratorio-360-acrilico-cristal-para-temperos-e-banca.png",
-      "price_cents": 3490,
-      "price_formatted": "R$ 34,90",
-      "original_price_cents": 6490,
-      "original_price_formatted": "R$ 64,90",
-      "discount_pct": 46,
-      "buy_url": "https://shopee.com.br/product/1012301/2298451003",
-      "marketplace": "shopee",
-      "marketplace_label": "Shopee",
-      "category": "organizacao",
-      "category_name": "Organização",
-      "tags": [
-        "organizacao",
-        "casinha",
-        "utilidades",
-        "ate50reais",
-        "baratinho"
-      ],
-      "hashtags": [
-        "#organizacao",
-        "#casinha",
-        "#utilidades",
-        "#ate50reais",
-        "#baratinho"
-      ],
-      "is_featured": false,
-      "featured_order": 999,
-      "published_at": "2026-12-30T02:12:44.578Z",
-      "popularity_score": 9630
     }
   ]
 }
