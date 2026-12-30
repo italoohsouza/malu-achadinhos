@@ -1,0 +1,14 @@
+{
+  "name": "malu-achadinhos",
+  "version": "2.0.0",
+  "description": "Vitrine pública inteligente do Achadinhos da Malu para GitHub Pages — zero backend, pesquisa em tempo real, hashtags clicáveis e URLs compartilháveis.",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "validate": "node scripts/validate-public-data.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "version": "20261230013532-55841f30",
+  "updated_at": "2026-12-30T01:35:32.877Z",
+  "items": [
+    {
+      "slug": "beleza",
+      "name": "Beleza",
+      "icon": "sparkles",
+      "sort_order": 1,
+      "is_featured": true,
+      "count": 0
+    },
+    {
+      "slug": "moda",
+      "name": "Moda",
+      "icon": "shirt",
+      "sort_order": 2,
+      "is_featured": true,
+      "count": 0
+    },
+    {
+      "slug": "casa",
+      "name": "Casa",
+      "icon": "home",
+      "sort_order": 3,
+      "is_featured": true,
+      "count": 1
+    },
+    {
+      "slug": "cozinha",
+      "name": "Cozinha",
+      "icon": "utensils",
+      "sort_order": 4,
+      "is_featured": true,
+      "count": 2
+    },
+    {
+      "slug": "tecnologia",
+      "name": "Tecnologia",
+      "icon": "cpu",
+      "sort_order": 5,
+      "is_featured": true,
+      "count": 1
+    },
+    {
+      "slug": "acessorios",
+      "name": "Acessórios",
+      "icon": "watch",
+      "sort_order": 6,
+      "is_featured": false,
+      "count": 0
+    },
+    {
+      "slug": "eletronicos",
+      "name": "Eletrônicos",
+      "icon": "headphones",
+      "sort_order": 7,
+      "is_featured": true,
+      "count": 1
+    },
+    {
+      "slug": "organizacao",
+      "name": "Organização",
+      "icon": "layers",
+      "sort_order": 8,
+      "is_featured": true,
+      "count": 1
+    },
+    {
+      "slug": "infantil",
+      "name": "Infantil",
+      "icon": "baby",
+      "sort_order": 9,
+      "is_featured": false,
+      "count": 0
+    },
+    {
+      "slug": "outros",
+      "name": "Outros",
+      "icon": "tag",
+      "sort_order": 10,
+      "is_featured": false,
+      "count": 0
+    }
+  ]
+}

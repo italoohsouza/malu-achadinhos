@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Achadinhos da Malu — Garimpo de Ofertas &amp; Links</title>
+  <meta name="description" content="Catálogo inteligente de Achadinhos da Malu! Pesquise produtos, explore categorias, filtre por hashtags e acesse direto os links de compra na Shopee e Mercado Livre.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Achadinhos da Malu — Garimpo de Ofertas &amp; Links">
+  <meta property="og:description" content="Os achadinhos mais legais da internet, selecionados pela Malu! Busque por nome, categoria ou #hashtag.">
+  <meta property="og:image" content="./assets/malu/wave.png">
+  <meta name="theme-color" content="#DF5E28">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23DF5E28'/%3E%3Ccircle cx='32' cy='32' r='22' fill='%23F2BE22'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial,sans-serif' font-size='34' font-weight='800' fill='%231B3C49'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=JetBrains+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="fallback-banner" class="fallback-banner" role="status" hidden>
+    <span id="fallback-banner-text">Mostrando a última versão salva no seu aparelho.</span>
+    <button type="button" class="btn-retry-inline" id="btn-retry-load">Tentar atualizar</button>
+  </div>
+
+  <!-- 1. HERO HEADER & 2. PRESENTATION + 3. SMART SEARCH -->
+  <header class="hero">
+    <div class="hero-blob hero-blob-yellow" aria-hidden="true"></div>
+    <div class="hero-blob hero-blob-orange" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <a href="./" class="brand-badge" id="brand-home-link">
+          <img src="./assets/malu/malu_avatar.png" alt="Logo da Malu" class="brand-avatar">
+          <span>Curadoria da Malu</span>
+        </a>
+        <h1 class="hero-title" id="hero-brand-name">Achadinhos da Malu</h1>
+        <p class="hero-tagline" id="hero-tagline">Os achadinhos mais legais da internet, testados e garimpados pela Malu!</p>
+
+        <!-- Smart Search Bar -->
+        <div class="search-wrap" role="search">
+          <div class="search-box">
+            <svg class="search-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              placeholder="Buscar fone bluetooth, #baratinho, cozinha, #001..."
+              autocomplete="off"
+              aria-label="Pesquisar achadinhos"
+            >
+            <button type="button" id="btn-clear-search" class="search-clear" aria-label="Limpar pesquisa" hidden>✕</button>
+          </div>
+          <ul id="search-suggestions" class="suggestions-list" role="listbox" hidden></ul>
+        </div>
+        <p class="search-hint">Dica da Malu: pesquise sem acento, combine palavras ou clique em uma <strong>#hashtag</strong> ✨</p>
+      </div>
+
+      <div class="hero-mascot" aria-hidden="true">
+        <div class="mascot-ring">
+          <img src="./assets/malu/wave.png" alt="Malu acenando para você">
+        </div>
+        <div class="mascot-bubble">Achei uns preços incríveis hoje! 🧡</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-body">
+    <!-- 4. FEATURED CATEGORIES -->
+    <section class="filter-section" aria-label="Categorias">
+      <div class="section-row">
+        <h2 class="section-heading">Explorar por categoria</h2>
+        <span class="meta-count" id="catalog-summary-count">Carregando...</span>
+      </div>
+      <div id="categories-strip" class="pills-strip" role="group" aria-label="Filtrar por categoria"></div>
+    </section>
+
+    <!-- 5. POPULAR HASHTAGS -->
+    <section class="filter-section" aria-label="Hashtags populares">
+      <div class="section-row">
+        <h2 class="section-heading">Hashtags populares</h2>
+      </div>
+      <div id="tags-strip" class="tags-strip" role="group" aria-label="Filtrar por hashtag"></div>
+    </section>
+
+    <!-- ACTIVE FILTERS, SORT & SHARE -->
+    <section class="controls-bar" aria-label="Controles do catálogo">
+      <div id="active-filters" class="active-filters" aria-live="polite"></div>
+      <div class="controls-right">
+        <select id="filter-store" class="control-select" aria-label="Filtrar loja">
+          <option value="">Todas as lojas</option>
+          <option value="shopee">Shopee</option>
+          <option value="mercadolivre">Mercado Livre</option>
+        </select>
+        <select id="filter-sort" class="control-select" aria-label="Ordenar resultados">
+          <option value="recentes">Mais recentes</option>
+          <option value="menor-preco">Menor preço</option>
+          <option value="maior-desconto">Maior desconto</option>
+          <option value="populares" id="sort-populares-opt">Mais populares</option>
+        </select>
+        <button type="button" class="btn-outline" id="btn-share-url">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          <span>Copiar link</span>
+        </button>
+        <button type="button" class="btn-ghost-clear" id="btn-clear-all" hidden>Limpar filtros</button>
+      </div>
+    </section>
+
+    <!-- 6. FEATURED PRODUCTS -->
+    <section id="featured-section" class="featured-section" aria-label="Achadinhos em destaque" hidden>
+      <div class="featured-banner">
+        <img src="./assets/malu/point_right.png" alt="" class="featured-mascot" aria-hidden="true">
+        <div>
+          <span class="eyebrow">Escolhas especiais</span>
+          <h2 class="featured-title">Achadinhos em Destaque</h2>
+        </div>
+      </div>
+      <div id="featured-grid" class="products-grid"></div>
+    </section>
+
+    <!-- 7. FULL CATALOG -->
+    <section class="catalog-section" aria-label="Catálogo completo">
+      <div class="section-row">
+        <h2 class="section-heading" id="catalog-heading">Todos os achadinhos</h2>
+        <span class="meta-count" id="results-count"></span>
+      </div>
+      <div id="catalog-grid" class="products-grid" aria-live="polite"></div>
+
+      <!-- Empty State -->
+      <div id="empty-state" class="empty-state" hidden>
+        <img src="./assets/malu/open_hands.png" alt="Malu procurando produtos">
+        <h3>Ops! A Malu não achou nada com esses filtros</h3>
+        <p id="empty-state-msg">Tente buscar palavras mais simples ou limpe os filtros para ver todo o catálogo.</p>
+        <button type="button" class="btn-cta" id="btn-empty-reset">Ver todos os achadinhos</button>
+      </div>
+
+      <!-- 8. PROGRESSIVE LOADING -->
+      <div id="load-more-wrap" class="load-more-wrap" hidden>
+        <button type="button" class="btn-load-more" id="btn-load-more">Carregar mais achadinhos</button>
+        <p class="meta-count" id="pagination-info"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/malu/thumbs_up.png" alt="Malu" class="footer-mascot">
+        <div>
+          <strong id="footer-brand-name">Achadinhos da Malu</strong>
+          <p id="footer-disclaimer">Preços e descontos podem variar conforme o estoque das lojas parceiras. Links de afiliado sem custo extra para você.</p>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <span id="footer-version">Catálogo estático • GitHub Pages</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
