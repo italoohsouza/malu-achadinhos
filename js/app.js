@@ -157,17 +157,19 @@ function priceHtml(p) {
 /* Nota, avaliações e vendas do anúncio: cada parte só existe se foi preenchida no painel. */
 function proofHtml(p, { full = false } = {}) {
   const [rating, reviews, sales] = [p.rating, p.reviews_count, p.sales_count].map((n) => Number(n) || 0);
-  const count = (n) => n.toLocaleString('pt-BR', full ? {} : { notation: 'compact' });
+  // Rótulo com "+" ou "mil" vem pronto do anúncio; número exato encolhe no card.
+  const count = (n, label) => (/[+a-z]/i.test(label || '') ? escapeHtml(label) : n.toLocaleString('pt-BR', full ? {} : { notation: 'compact' }));
+  const reviewsCount = count(reviews, p.reviews_label);
   const score = rating.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   const reviewsWord = reviews === 1 ? 'avaliação' : 'avaliações';
   // No card, ao lado da nota, o total vai entre parênteses para caber no celular.
   const reviewsText = rating > 0 && !full
-    ? `<span aria-hidden="true">(${count(reviews)})</span><span class="sr-only">${count(reviews)} ${reviewsWord}</span>`
-    : `${count(reviews)} ${reviewsWord}`;
+    ? `<span aria-hidden="true">(${reviewsCount})</span><span class="sr-only">${reviewsCount} ${reviewsWord}</span>`
+    : `${reviewsCount} ${reviewsWord}`;
   const parts = [
     rating > 0 && `<span class="proof-rating"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.5 1.2 6.4L12 17.3l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><span class="sr-only">Nota </span><strong>${score}</strong>${full ? ' de 5' : '<span class="sr-only"> de 5</span>'}</span>`,
     reviews > 0 && `<span>${reviewsText}</span>`,
-    sales > 0 && `<span>${count(sales)} ${sales === 1 ? 'vendido' : 'vendidos'}</span>`,
+    sales > 0 && `<span>${count(sales, p.sales_label)} ${sales === 1 ? 'vendido' : 'vendidos'}</span>`,
   ].filter(Boolean);
   return parts.length ? `<div class="proof">${parts.join('')}</div>` : '';
 }
