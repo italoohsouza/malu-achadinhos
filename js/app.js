@@ -154,6 +154,24 @@ function priceHtml(p) {
     ${p.original_price_formatted ? `<s class="price-previous"><span class="sr-only">Antes: </span>${escapeHtml(p.original_price_formatted)}</s>` : ''}`;
 }
 
+/* Nota, avaliações e vendas do anúncio: cada parte só existe se foi preenchida no painel. */
+function proofHtml(p, { full = false } = {}) {
+  const [rating, reviews, sales] = [p.rating, p.reviews_count, p.sales_count].map((n) => Number(n) || 0);
+  const count = (n) => n.toLocaleString('pt-BR', full ? {} : { notation: 'compact' });
+  const score = rating.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const reviewsWord = reviews === 1 ? 'avaliação' : 'avaliações';
+  // No card, ao lado da nota, o total vai entre parênteses para caber no celular.
+  const reviewsText = rating > 0 && !full
+    ? `<span aria-hidden="true">(${count(reviews)})</span><span class="sr-only">${count(reviews)} ${reviewsWord}</span>`
+    : `${count(reviews)} ${reviewsWord}`;
+  const parts = [
+    rating > 0 && `<span class="proof-rating"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.5 1.2 6.4L12 17.3l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><span class="sr-only">Nota </span><strong>${score}</strong>${full ? ' de 5' : '<span class="sr-only"> de 5</span>'}</span>`,
+    reviews > 0 && `<span>${reviewsText}</span>`,
+    sales > 0 && `<span>${count(sales)} ${sales === 1 ? 'vendido' : 'vendidos'}</span>`,
+  ].filter(Boolean);
+  return parts.length ? `<div class="proof">${parts.join('')}</div>` : '';
+}
+
 function storeTagHtml(p) {
   return `<span class="store-tag ${escapeHtml(p.marketplace || 'shopee')}">${escapeHtml(p.marketplace_label || 'Shopee')}</span>`;
 }
@@ -173,6 +191,7 @@ function renderCardHtml(p) {
       <div class="card-body">
         <h3 class="card-title"><button type="button" class="card-open" aria-haspopup="dialog">${escapeHtml(p.name)}</button></h3>
         <div class="card-price">${priceHtml(p)}</div>
+        ${proofHtml(p)}
         <div class="card-foot">${storeTagHtml(p)}<span class="card-code">${escapeHtml(p.code)}</span></div>
         ${buyLinkHtml(p)}
       </div>
@@ -206,6 +225,7 @@ function openProductDetail(slug) {
       <div class="detail-body">
         <div class="detail-meta">${storeTagHtml(p)}<span>${escapeHtml(p.category_name || p.category)}</span><span>${escapeHtml(p.code)}</span></div>
         <h2 id="dialog-title">${escapeHtml(p.name)}</h2>
+        ${proofHtml(p, { full: true })}
         <div class="detail-price">${priceHtml(p)}${p.discount_pct ? `<span class="discount-badge">-${p.discount_pct}%</span>` : ''}</div>
         ${p.description ? `<p class="detail-desc">${escapeHtml(p.description)}</p>` : ''}
         <div class="detail-actions">

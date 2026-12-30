@@ -285,7 +285,12 @@
 .card-price { display: grid; margin-top: 8px; }
 .price-current { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.25; }
 .price-previous { color: var(--color-text-secondary); font-size: var(--text-caption); text-decoration: line-through; }
-.card-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: auto 0 10px; padding-top: 8px; }
+.proof { display: flex; flex-wrap: wrap; align-items: center; gap: 0 7px; margin-top: 6px; color: var(--color-text-secondary); font-size: var(--text-caption); font-weight: 600; }
+.proof-rating { display: inline-flex; align-items: center; gap: 4px; }
+.proof-rating strong { color: var(--color-text); }
+.proof-rating svg { fill: var(--color-primary); stroke: var(--color-text); stroke-width: 1.4; stroke-linejoin: round; }
+.detail .proof { margin-top: 0; gap: 2px 14px; font-size: var(--text-small); }
+.card-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2px 8px; margin: auto 0 10px; padding-top: 8px; }
 .card-code { color: var(--color-text-secondary); font-size: var(--text-caption); font-weight: 600; }
 .product-card .btn-buy { position: relative; z-index: 1; padding-inline: 8px; }
 

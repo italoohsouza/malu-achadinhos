@@ -75,6 +75,10 @@ export function validatePublicDirectory() {
 
     if (!p.name || !p.code || !p.description) errors.push(`Campos obrigatórios ausentes em ${p.code || p.id}`);
     if (!Number.isInteger(p.price_cents) || p.price_cents <= 0) errors.push(`price_cents inválido em ${p.code}`);
+    if (p.rating != null && !(p.rating > 0 && p.rating <= 5)) errors.push(`Nota inválida em ${p.code}: ${p.rating}`);
+    for (const key of ['reviews_count', 'sales_count']) {
+      if (p[key] != null && !(Number.isInteger(p[key]) && p[key] > 0)) errors.push(`${key} inválido em ${p.code}: ${p[key]}`);
+    }
     if (!/^https?:\/\//.test(p.buy_url || '')) errors.push(`buy_url inválida em ${p.code}`);
     if (!catSlugs.has(p.category)) errors.push(`Categoria inexistente em ${p.code}: ${p.category}`);
     if (p.image && p.image.startsWith('./assets/')) {
