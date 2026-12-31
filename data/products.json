@@ -1,7 +1,51 @@
 {
-  "version": "20261230225608-8828626c",
-  "updated_at": "2026-12-30T22:56:08.160Z",
+  "version": "20261231034522-00c36051",
+  "updated_at": "2026-12-31T03:45:22.970Z",
   "items": [
+    {
+      "id": 11,
+      "code": "#002",
+      "name": "Kit 20 Potes Herméticos 2,3litros 1,1litro 480ml Organização",
+      "slug": "kit-20-potes-hermeticos-2-3litros-1-1litro-480ml-organizacao-002",
+      "description": "Imagine abrir o armário da cozinha e ver tudo perfeitamente organizado em potes transparentes e uniformes? Com potes herméticos, você consegue manter um visual harmonioso e organizado, sabendo exatamente onde está cada ingrediente, sem o caos das embalagens.",
+      "keywords": "potes herméticos, organizadores de cozinha, kit 20 peças, potes transparentes, porta mantimentos, organização de armários, armazenamento de alimentos, potes empilháveis",
+      "image": "./assets/products/kit-20-potes-hermeticos-2-3litros-1-1litro-480ml-organizacao-002.webp",
+      "price_cents": 21556,
+      "price_formatted": "R$ 215,56",
+      "original_price_cents": null,
+      "original_price_formatted": null,
+      "discount_pct": null,
+      "buy_url": "https://s.shopee.com.br/8KsHC64AB6",
+      "marketplace": "shopee",
+      "marketplace_label": "Shopee",
+      "category": "cozinha",
+      "category_name": "Cozinha",
+      "tags": [
+        "achadinho",
+        "casinha",
+        "organizacao",
+        "ate50reais",
+        "baratinho",
+        "promocao"
+      ],
+      "hashtags": [
+        "#achadinho",
+        "#casinha",
+        "#organizacao",
+        "#ate50reais",
+        "#baratinho",
+        "#promocao"
+      ],
+      "is_featured": true,
+      "featured_order": 999,
+      "published_at": "2026-12-31T03:45:21.312Z",
+      "rating": 4.9,
+      "reviews_count": 10400,
+      "sales_count": 20000,
+      "reviews_label": "+10,4 mil",
+      "sales_label": "+20 mil",
+      "popularity_score": 20000
+    },
     {
       "id": 10,
       "code": "#001",

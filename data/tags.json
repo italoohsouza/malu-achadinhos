@@ -1,28 +1,40 @@
 {
-  "version": "20261230225608-8828626c",
-  "updated_at": "2026-12-30T22:56:08.160Z",
+  "version": "20261231034522-00c36051",
+  "updated_at": "2026-12-31T03:45:22.970Z",
   "items": [
     {
       "slug": "achadinho",
       "label": "#achadinho",
       "is_popular": true,
-      "count": 1
+      "count": 2
     },
     {
       "slug": "baratinho",
       "label": "#baratinho",
       "is_popular": true,
-      "count": 1
+      "count": 2
     },
     {
       "slug": "casinha",
       "label": "#casinha",
       "is_popular": true,
-      "count": 1
+      "count": 2
     },
     {
       "slug": "promocao",
       "label": "#promocao",
+      "is_popular": true,
+      "count": 2
+    },
+    {
+      "slug": "ate50reais",
+      "label": "#ate50reais",
+      "is_popular": true,
+      "count": 1
+    },
+    {
+      "slug": "organizacao",
+      "label": "#organizacao",
       "is_popular": true,
       "count": 1
     },
@@ -33,12 +45,6 @@
       "count": 1
     },
     {
-      "slug": "ate50reais",
-      "label": "#ate50reais",
-      "is_popular": true,
-      "count": 0
-    },
-    {
       "slug": "beleza",
       "label": "#beleza",
       "is_popular": true,
@@ -47,12 +53,6 @@
     {
       "slug": "moda",
       "label": "#moda",
-      "is_popular": true,
-      "count": 0
-    },
-    {
-      "slug": "organizacao",
-      "label": "#organizacao",
       "is_popular": true,
       "count": 0
     },
