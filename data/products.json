@@ -1,7 +1,49 @@
 {
-  "version": "20270102124708-694f568b",
-  "updated_at": "2027-01-02T12:47:08.805Z",
+  "version": "20270102130202-92c98278",
+  "updated_at": "2027-01-02T13:02:02.194Z",
   "items": [
+    {
+      "id": 13,
+      "code": "#004",
+      "name": "Tábua de Churrasco Madeira Teca com Tampa de Vidro",
+      "slug": "tabua-de-churrasco-madeira-teca-com-tampa-de-vidro-004",
+      "description": "Carne esfriando e pegando mosca na mesa do churrasco? Essa tábua gamela em madeira teca tem tampa de vidro com encaixe sob medida: protege, mantém a carne quentinha e ainda vira peça de apresentação. Madeira teca resistente à umidade, 51 cm de comprimento, canaleta para o suco da carne e acabamento premium. É só aplicar óleo mineral a cada 15 dias para manter o brilho.",
+      "keywords": "tábua de churrasco, tábua madeira teca, gamela com tampa de vidro, tábua para carne, acessórios churrasco",
+      "image": "https://down-br.img.susercontent.com/file/br-11134207-820lc-mnfrukw8kp389e",
+      "price_cents": 20891,
+      "price_formatted": "R$ 208,91",
+      "original_price_cents": 21990,
+      "original_price_formatted": "R$ 219,90",
+      "discount_pct": 5,
+      "buy_url": "https://s.shopee.com.br/4LMCEue9E3",
+      "marketplace": "shopee",
+      "marketplace_label": "Shopee",
+      "category": "cozinha",
+      "category_name": "Cozinha",
+      "tags": [
+        "achadinho",
+        "churrasco",
+        "cozinha",
+        "utilidades",
+        "presente"
+      ],
+      "hashtags": [
+        "#achadinho",
+        "#churrasco",
+        "#cozinha",
+        "#utilidades",
+        "#presente"
+      ],
+      "is_featured": true,
+      "featured_order": 999,
+      "published_at": "2027-01-02T13:01:46.937Z",
+      "rating": 4.8,
+      "reviews_count": 317,
+      "sales_count": null,
+      "reviews_label": "317",
+      "sales_label": null,
+      "popularity_score": null
+    },
     {
       "id": 12,
       "code": "#003",

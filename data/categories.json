@@ -1,6 +1,6 @@
 {
-  "version": "20270102124708-694f568b",
-  "updated_at": "2027-01-02T12:47:08.805Z",
+  "version": "20270102130202-92c98278",
+  "updated_at": "2027-01-02T13:02:02.194Z",
   "items": [
     {
       "slug": "beleza",
@@ -32,7 +32,7 @@
       "icon": "utensils",
       "sort_order": 4,
       "is_featured": true,
-      "count": 3
+      "count": 4
     },
     {
       "slug": "tecnologia",
