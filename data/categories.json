@@ -1,6 +1,6 @@
 {
-  "version": "20270102130202-92c98278",
-  "updated_at": "2027-01-02T13:02:02.194Z",
+  "version": "20270102173840-2a041008",
+  "updated_at": "2027-01-02T17:38:40.235Z",
   "items": [
     {
       "slug": "beleza",
@@ -56,7 +56,7 @@
       "icon": "headphones",
       "sort_order": 7,
       "is_featured": true,
-      "count": 0
+      "count": 1
     },
     {
       "slug": "organizacao",

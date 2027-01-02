@@ -1,10 +1,22 @@
 {
-  "version": "20270102130202-92c98278",
-  "updated_at": "2027-01-02T13:02:02.194Z",
+  "version": "20270102173840-2a041008",
+  "updated_at": "2027-01-02T17:38:40.235Z",
   "items": [
     {
       "slug": "achadinho",
       "label": "#achadinho",
+      "is_popular": true,
+      "count": 5
+    },
+    {
+      "slug": "promocao",
+      "label": "#promocao",
+      "is_popular": true,
+      "count": 4
+    },
+    {
+      "slug": "utilidades",
+      "label": "#utilidades",
       "is_popular": true,
       "count": 4
     },
@@ -21,18 +33,6 @@
       "count": 3
     },
     {
-      "slug": "promocao",
-      "label": "#promocao",
-      "is_popular": true,
-      "count": 3
-    },
-    {
-      "slug": "utilidades",
-      "label": "#utilidades",
-      "is_popular": true,
-      "count": 3
-    },
-    {
       "slug": "organizacao",
       "label": "#organizacao",
       "is_popular": true,
@@ -41,6 +41,12 @@
     {
       "slug": "ate50reais",
       "label": "#ate50reais",
+      "is_popular": true,
+      "count": 1
+    },
+    {
+      "slug": "tecnologia",
+      "label": "#tecnologia",
       "is_popular": true,
       "count": 1
     },
@@ -71,12 +77,6 @@
     {
       "slug": "moda",
       "label": "#moda",
-      "is_popular": true,
-      "count": 0
-    },
-    {
-      "slug": "tecnologia",
-      "label": "#tecnologia",
       "is_popular": true,
       "count": 0
     }

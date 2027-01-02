@@ -1,6 +1,6 @@
 {
-  "version": "20270102130202-92c98278",
-  "updated_at": "2027-01-02T13:02:02.194Z",
+  "version": "20270102173840-2a041008",
+  "updated_at": "2027-01-02T17:38:40.235Z",
   "items": [
     {
       "id": 13,
@@ -173,6 +173,46 @@
       "reviews_label": "+65 mil",
       "sales_label": "+100 mil",
       "popularity_score": 100000
+    },
+    {
+      "id": 14,
+      "code": "#005",
+      "name": "Caixa de Som Bluetooth Portátil Potente IPX6 com RGB",
+      "slug": "caixa-de-som-bluetooth-portatil-potente-ipx6-com-rgb-005",
+      "description": "Som potente de 15W numa caixinha compacta que cabe na mochila: Bluetooth 5.3, pendrive, cartão TF, AUX e rádio FM, iluminação RGB e resistência à água IPX6 para usar na piscina, no churrasco e em casa. Bateria de 1500mAh com até 2 horas de música e função TWS para parear com outra caixa.",
+      "keywords": "caixa de som bluetooth, caixinha de som portatil, som potente, ipx6",
+      "image": "https://down-br.img.susercontent.com/file/sg-11134201-8258p-mh3v5r1a6x5w4e.webp",
+      "price_cents": 6290,
+      "price_formatted": "R$ 62,90",
+      "original_price_cents": 9990,
+      "original_price_formatted": "R$ 99,90",
+      "discount_pct": 37,
+      "buy_url": "https://s.shopee.com.br/1qerYPVs2U",
+      "marketplace": "shopee",
+      "marketplace_label": "Shopee",
+      "category": "eletronicos",
+      "category_name": "Eletrônicos",
+      "tags": [
+        "achadinho",
+        "tecnologia",
+        "utilidades",
+        "promocao"
+      ],
+      "hashtags": [
+        "#achadinho",
+        "#tecnologia",
+        "#utilidades",
+        "#promocao"
+      ],
+      "is_featured": false,
+      "featured_order": 999,
+      "published_at": "2027-01-02T17:38:16.729Z",
+      "rating": 4.8,
+      "reviews_count": 2700,
+      "sales_count": null,
+      "reviews_label": "2.700",
+      "sales_label": null,
+      "popularity_score": null
     }
   ]
 }
