@@ -1,7 +1,51 @@
 {
-  "version": "20261231034522-00c36051",
-  "updated_at": "2026-12-31T03:45:22.970Z",
+  "version": "20270102124708-694f568b",
+  "updated_at": "2027-01-02T12:47:08.805Z",
   "items": [
+    {
+      "id": 12,
+      "code": "#003",
+      "name": "Porta-Temperos Giratório Preto 9 Potes de Vidro Premium",
+      "slug": "porta-temperos-giratorio-preto-9-potes-de-vidro-premium-003",
+      "description": "Seus temperos vivem espalhados e você nunca acha o que procura na hora de cozinhar? Esse porta-temperos giratório 360° deixa os 9 potes de vidro sempre à mão: é só girar e pegar. Tampa dosadora para controlar a quantidade, design preto moderno que combina com qualquer cozinha e potes de vidro reforçado, fáceis de limpar. Também tem opções com 6 e 12 potes no anúncio.",
+      "keywords": "porta temperos giratório, porta condimentos, organizador de temperos, potes de vidro, cozinha organizada, suporte giratório 360",
+      "image": "https://down-br.img.susercontent.com/file/br-11134207-820l4-mnkdrwnc46x07d",
+      "price_cents": 3699,
+      "price_formatted": "R$ 36,99",
+      "original_price_cents": 9999,
+      "original_price_formatted": "R$ 99,99",
+      "discount_pct": 63,
+      "buy_url": "https://s.shopee.com.br/3g6VQPurU8",
+      "marketplace": "shopee",
+      "marketplace_label": "Shopee",
+      "category": "cozinha",
+      "category_name": "Cozinha",
+      "tags": [
+        "achadinho",
+        "casinha",
+        "organizacao",
+        "utilidades",
+        "promocao",
+        "baratinho"
+      ],
+      "hashtags": [
+        "#achadinho",
+        "#casinha",
+        "#organizacao",
+        "#utilidades",
+        "#promocao",
+        "#baratinho"
+      ],
+      "is_featured": true,
+      "featured_order": 999,
+      "published_at": "2027-01-02T12:46:56.477Z",
+      "rating": 4.9,
+      "reviews_count": 7700,
+      "sales_count": null,
+      "reviews_label": "7.700",
+      "sales_label": null,
+      "popularity_score": null
+    },
     {
       "id": 11,
       "code": "#002",
